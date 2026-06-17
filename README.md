@@ -136,3 +136,4 @@ This project was built with extensive use of Cursor AI. Below is a summary of ho
 - **DTO layer** — Keeps JPA entities out of the REST contract and supports validation annotations.
 # orderprocessingsystem
 # orderprocessingsystem
+# orderprocessingsystem
