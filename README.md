@@ -135,3 +135,4 @@ This project was built with extensive use of Cursor AI. Below is a summary of ho
 - **Separate cancel endpoint** — Clearer API semantics than overloading the status update endpoint.
 - **DTO layer** — Keeps JPA entities out of the REST contract and supports validation annotations.
 # orderprocessingsystem
+# orderprocessingsystem
