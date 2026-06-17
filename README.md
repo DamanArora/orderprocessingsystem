@@ -134,3 +134,4 @@ This project was built with extensive use of Cursor AI. Below is a summary of ho
 - **Explicit status transition rules** — Prevents invalid jumps (e.g., `PENDING` directly to `DELIVERED`).
 - **Separate cancel endpoint** — Clearer API semantics than overloading the status update endpoint.
 - **DTO layer** — Keeps JPA entities out of the REST contract and supports validation annotations.
+# orderprocessingsystem
